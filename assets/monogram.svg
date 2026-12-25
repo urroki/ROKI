@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="ROKI Signal Aperture Monogram">
+  <!-- Left Architectural Stem -->
+  <path d="M15 13H22V51H15V13Z" fill="#F3EFE6"/>
+  <!-- Seamless 45-Degree Chamfered Aperture Bowl + Vector Leg -->
+  <path d="M26 13H40.5L49 21.5V27.5L40.5 36L49.5 51H41.5L32.5 36H26V29.5H37.8L42 25.3V23.7L37.8 19.5H26V13Z" fill="#F3EFE6"/>
+  <!-- Signal Brass Focal Diamond -->
+  <path d="M29.2 42.5L33.7 47L29.2 51.5L24.7 47L29.2 42.5Z" fill="#C9A96E"/>
+</svg>

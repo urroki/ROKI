@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 48" fill="none" role="img" aria-label="ROKI">
+  <!-- R (Seamless Signal Aperture R) -->
+  <path d="M4 6H10.5V42H4V6Z" fill="#F3EFE6"/>
+  <path d="M14.5 6H29.5L37.5 14V20L29.5 28L38 42H30.5L22 28H14.5V22H26.8L31 17.8V16.2L26.8 12H14.5V6Z" fill="#F3EFE6"/>
+  <path d="M18 34.4L21.8 38.2L18 42L14.2 38.2L18 34.4Z" fill="#C9A96E"/>
+
+  <!-- O (Chamfered Architectural Octagon) -->
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M64 6H83L92 15V33L83 42H64L55 33V15L64 6ZM66.7 12.2L61.5 17.4V30.6L66.7 35.8H80.3L85.5 30.6V17.4L80.3 12.2H66.7Z" fill="#F3EFE6"/>
+
+  <!-- K (Split Aperture Vector K) -->
+  <path d="M114 6H120.5V42H114V6Z" fill="#F3EFE6"/>
+  <path d="M139.5 6H147.5L130.5 23.5L148.5 42H140.2L123.5 24.5V22.5L139.5 6Z" fill="#F3EFE6"/>
+
+  <!-- I (Precision Pillar + Signal Node) -->
+  <path d="M170 6H176.5V42H170V6Z" fill="#F3EFE6"/>
+  <path d="M188 34.4L191.8 38.2L188 42L184.2 38.2L188 34.4Z" fill="#C9A96E"/>
+</svg>
