@@ -12,13 +12,13 @@
   <meta name="theme-color" content="#09090b">
   <link rel="canonical" href="https://urroki.github.io/ROKI/">
 
-  <!-- Custom Brand Favicons (GitHub Pages /ROKI/ Compatible Relative Paths) -->
+  <!-- Custom Brand Favicons -->
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="alternate icon" href="./favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
 
-  <!-- Critical Above-the-Fold Font Preloads -->
+  <!-- Critical Font Preloads -->
   <link
     rel="preload"
     href="./assets/fonts/plus-jakarta-sans-latin.woff2"
@@ -51,10 +51,8 @@
     content="ROKI — Researching Narratives. Analyzing Markets. Exploring Web3. Signal over noise."
   >
 
-  <!-- X / Twitter Card Metadata -->
+  <!-- X Card Metadata -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@rokixzone">
-  <meta name="twitter:creator" content="@rokixzone">
   <meta name="twitter:title" content="ROKI — Independent Web3 Researcher &amp; Crypto Analyst">
   <meta
     name="twitter:description"
@@ -62,7 +60,7 @@
   >
   <meta name="twitter:image" content="https://urroki.github.io/ROKI/assets/og-card.png">
 
-  <!-- Modular Stylesheets -->
+  <!-- Stylesheets -->
   <link rel="stylesheet" href="./styles/tokens.css">
   <link rel="stylesheet" href="./styles/layout.css">
   <link rel="stylesheet" href="./styles/components.css">
@@ -76,7 +74,6 @@
       "mainEntity": {
         "@type": "Person",
         "name": "ROKI",
-        "alternateName": "urroki",
         "jobTitle": "Independent Web3 Researcher & Crypto Analyst",
         "description": "Web3 Content Creator, Crypto Researcher, Ecosystem Contributor, and Independent Crypto Analyst. Researching Narratives. Analyzing Markets. Exploring Web3.",
         "url": "https://urroki.github.io/ROKI/",
@@ -93,7 +90,7 @@
   <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
 
   <!-- ======================================================================
-       MINIMAL STICKY HEADER
+       HEADER
        ====================================================================== -->
   <header class="site-header">
     <div class="container header-inner">
@@ -101,16 +98,16 @@
         <img
           src="./assets/monogram.svg"
           alt=""
-          width="27"
-          height="27"
+          width="25"
+          height="25"
           class="brand-mark"
           fetchpriority="high"
         >
         <img
           src="./assets/wordmark.svg"
           alt="ROKI"
-          width="76"
-          height="16"
+          width="68"
+          height="14"
           class="brand-wordmark"
           fetchpriority="high"
         >
@@ -127,65 +124,60 @@
         </ul>
       </nav>
 
-      <div class="header-actions">
-        <a
-          href="https://x.com/rokixzone"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="header-x-link"
-        >
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-          </svg>
-          <span>@rokixzone</span>
-        </a>
-
-        <button
-          type="button"
-          id="drawer-open"
-          class="drawer-trigger"
-          aria-expanded="false"
-          aria-controls="nav-drawer"
-        >
-          <span>Menu</span>
-          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M2 5H14M2 11H14" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
-          </svg>
-        </button>
-      </div>
+      <button
+        type="button"
+        id="drawer-open"
+        class="drawer-trigger"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="nav-drawer"
+      >
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M2.5 5.5H15.5M2.5 12.5H15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+        </svg>
+      </button>
     </div>
   </header>
 
   <!-- ======================================================================
-       MOBILE NAVIGATION DRAWER (<dialog>)
+       MOBILE DRAWER
        ====================================================================== -->
   <dialog class="nav-drawer" id="nav-drawer" aria-label="Navigation menu">
     <div class="nav-drawer-scroller">
       <nav class="nav-drawer-sheet" aria-label="Mobile">
         <div>
           <div class="drawer-top">
-            <span class="drawer-label">Menu</span>
-            <button type="button" id="drawer-close" class="drawer-close" autofocus>
-              Close <span aria-hidden="true">&times;</span>
+            <span class="drawer-label">ROKI</span>
+            <button type="button" id="drawer-close" class="drawer-close" aria-label="Close menu" autofocus>
+              <span aria-hidden="true">&times;</span>
             </button>
           </div>
 
           <ul class="drawer-nav-list">
-            <li><a href="#home" class="drawer-nav-link" data-nav-section="home"><span>Home</span><span class="drawer-nav-num">00</span></a></li>
-            <li><a href="#about" class="drawer-nav-link" data-nav-section="about"><span>About</span><span class="drawer-nav-num">01</span></a></li>
-            <li><a href="#research" class="drawer-nav-link" data-nav-section="research"><span>Research</span><span class="drawer-nav-num">02</span></a></li>
-            <li><a href="#ecosystem" class="drawer-nav-link" data-nav-section="ecosystem"><span>Ecosystem</span><span class="drawer-nav-num">03</span></a></li>
-            <li><a href="#writing" class="drawer-nav-link" data-nav-section="writing"><span>Writing</span><span class="drawer-nav-num">04</span></a></li>
-            <li><a href="#connect" class="drawer-nav-link" data-nav-section="connect"><span>Connect</span><span class="drawer-nav-num">05</span></a></li>
+            <li><a href="#home" class="drawer-nav-link" data-nav-section="home">Home</a></li>
+            <li><a href="#about" class="drawer-nav-link" data-nav-section="about">About</a></li>
+            <li><a href="#research" class="drawer-nav-link" data-nav-section="research">Research</a></li>
+            <li><a href="#ecosystem" class="drawer-nav-link" data-nav-section="ecosystem">Ecosystem</a></li>
+            <li><a href="#writing" class="drawer-nav-link" data-nav-section="writing">Writing</a></li>
+            <li><a href="#connect" class="drawer-nav-link" data-nav-section="connect">Connect</a></li>
           </ul>
         </div>
 
         <div class="drawer-footer">
           <p class="drawer-motto">&ldquo;Signal over noise.&rdquo;</p>
-          <div class="drawer-channels">
-            <a href="https://x.com/rokixzone" target="_blank" rel="noopener noreferrer" class="drawer-channel-pill">X &#8599;</a>
-            <a href="https://t.me/UrRokiX" target="_blank" rel="noopener noreferrer" class="drawer-channel-pill">Telegram &#8599;</a>
-            <a href="https://github.com/urroki" target="_blank" rel="noopener noreferrer" class="drawer-channel-pill">GitHub &#8599;</a>
+          <div class="social-icon-bar is-compact">
+            <a href="https://x.com/rokixzone" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="X">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://t.me/UrRokiX" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+            </a>
+            <a href="https://discord.com/users/urroki" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Discord">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>
+            </a>
+            <a href="https://github.com/urroki" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
           </div>
         </div>
       </nav>
@@ -196,337 +188,234 @@
        MAIN CONTENT
        ====================================================================== -->
   <main id="main-content">
-    <!-- A. HERO -->
+    <!-- HERO -->
     <section id="home" class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <p class="hero-eyebrow">
-            Web3 Content Creator &middot; Crypto Researcher &middot; Ecosystem Contributor &middot; Independent Analyst
-          </p>
+      <div class="container">
+        <img
+          src="./assets/favicon.svg"
+          alt=""
+          width="40"
+          height="40"
+          class="hero-top-mark"
+        >
 
-          <h1 id="main-heading" tabindex="-1" class="hero-title">ROKI</h1>
+        <p class="hero-eyebrow">
+          Web3 Content Creator &middot; Crypto Researcher &middot; Independent Analyst
+        </p>
 
-          <p class="hero-philosophy">
-            Researching <em>Narratives.</em><br>
-            Analyzing <em>Markets.</em><br>
-            Exploring <em>Web3.</em>
-          </p>
+        <h1 id="main-heading" tabindex="-1" class="hero-title">ROKI</h1>
 
-          <p class="hero-signature">Signal over noise.</p>
+        <p class="hero-philosophy">
+          Researching <em>Narratives.</em><br>
+          Analyzing <em>Markets.</em><br>
+          Exploring <em>Web3.</em>
+        </p>
 
-          <p class="hero-intro">
-            Exploring blockchain infrastructure, cryptographic privacy, post-quantum
-            security, and emerging Web3 ecosystems through independent, evidence-led
-            observation.
-          </p>
+        <p class="hero-signature">Signal over noise.</p>
 
-          <div class="hero-cta-row">
-            <a href="#research" class="btn-primary">
-              <span>Explore Research</span>
+        <p class="hero-intro">
+          Exploring blockchain infrastructure, privacy cryptography, post-quantum
+          security, and emerging Web3 ecosystems through independent observation.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#research" class="btn-primary">Explore Research</a>
+
+          <div class="social-icon-bar is-compact">
+            <a href="https://x.com/rokixzone" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="X">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
-            <a
-              href="https://x.com/rokixzone"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-secondary"
-            >
-              <span>Follow @rokixzone</span>
-              <span aria-hidden="true">&#8599;</span>
+            <a href="https://t.me/UrRokiX" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+            </a>
+            <a href="https://discord.com/users/urroki" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Discord">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>
+            </a>
+            <a href="https://github.com/urroki" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
             </a>
           </div>
-        </div>
-
-        <!-- Minimal Frameless Geometric Brand Emblem -->
-        <div class="hero-emblem-stage" aria-hidden="true">
-          <svg class="hero-emblem-svg" viewBox="0 0 220 220" fill="none">
-            <circle cx="110" cy="110" r="96" stroke="#F4F1EA" stroke-opacity="0.06" stroke-width="1"/>
-            <circle cx="110" cy="110" r="68" stroke="#F4F1EA" stroke-opacity="0.1" stroke-dasharray="2 4" stroke-width="1"/>
-            <rect x="62" y="62" width="96" height="96" rx="14" fill="#101114" stroke="#F4F1EA" stroke-opacity="0.16" stroke-width="1"/>
-            <g transform="translate(74, 74) scale(1.125)">
-              <path d="M15 13H22V51H15V13Z" fill="#F4F1EA"/>
-              <path d="M26 13H40.5L49 21.5V27.5L40.5 36L49.5 51H41.5L32.5 36H26V29.5H37.8L42 25.3V23.7L37.8 19.5H26V13Z" fill="#F4F1EA"/>
-              <path d="M29.2 42.5L33.7 47L29.2 51.5L24.7 47L29.2 42.5Z" fill="#C9A96E"/>
-            </g>
-          </svg>
-          <span class="hero-emblem-caption">Est. 2020 &middot; 0x524F4B49</span>
         </div>
       </div>
     </section>
 
-    <!-- B. ABOUT -->
+    <!-- 01 / ABOUT -->
     <section id="about" class="editorial-section reveal-on-scroll">
-      <div class="container section-grid">
-        <div class="section-label"><span>01</span> About</div>
-
-        <div>
-          <div class="section-intro-head">
-            <h2>Independent inquiry over <em>market noise.</em></h2>
-          </div>
-
-          <div class="about-prose">
-            <p>
-              I am ROKI&mdash;an independent crypto researcher, Web3 content creator,
-              and ecosystem contributor exploring decentralized technologies since 2020.
-            </p>
-            <p>
-              My work examines what protocols actually build: confidential smart contracts,
-              post-quantum consensus, zero-knowledge systems, token incentive design, and
-              early-stage Layer-1 ecosystems. Rather than offering trading calls or
-              promotional hype, I test emerging networks firsthand, study technical
-              documentation, and share concise observations in public.
-            </p>
-          </div>
-
-          <div class="about-principles">
-            <div class="principle">
-              <h3>First-Principles</h3>
-              <p>Evaluating protocol mechanics, cryptography, and value sinks before narratives.</p>
-            </div>
-            <div class="principle">
-              <h3>Clear Synthesis</h3>
-              <p>Distilling complex technical designs into readable commentary and threads.</p>
-            </div>
-            <div class="principle">
-              <h3>Independent Stance</h3>
-              <p>Personal research and observation&mdash;not financial advice or paid promotion.</p>
-            </div>
-          </div>
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">01 &middot; About</span>
+          <h2>Independent inquiry over market noise.</h2>
         </div>
-      </div>
-    </section>
 
-    <!-- C. RESEARCH & ANALYSIS -->
-    <section id="research" class="editorial-section reveal-on-scroll">
-      <div class="container section-grid">
-        <div class="section-label"><span>02</span> Research</div>
-
-        <div>
-          <div class="section-intro-head">
-            <h2>Protocol studies &amp; <em>field notes.</em></h2>
-            <p class="section-lead">
-              Selected technical domains and projects under independent observation,
-              clearly separating verified protocol facts from personal analysis.
-            </p>
-          </div>
-
-          <div
-            id="research-filter-bar"
-            class="category-filter-bar"
-            role="group"
-            aria-label="Filter research by category"
-          ></div>
-
-          <div id="research-list" class="research-list">
-            <article class="research-row">
-              <div>
-                <div class="research-meta">
-                  <span class="research-primary-cat">Privacy Technology</span>
-                  <span aria-hidden="true">&middot;</span>
-                  <time>2026</time>
-                </div>
-                <h3>Zama</h3>
-                <p class="research-summary">
-                  Exploring how Fully Homomorphic Encryption (FHE) enables confidential smart contracts directly atop public EVM networks without sacrificing composability.
-                </p>
-              </div>
-            </article>
-          </div>
-
-          <p class="section-footnote">
-            Featured projects represent independent research interests, not official partnerships or endorsements.
+        <div class="about-prose">
+          <p>
+            I am ROKI&mdash;an independent crypto researcher, Web3 content creator,
+            and ecosystem contributor exploring decentralized technologies since 2020.
+          </p>
+          <p>
+            My focus lies in examining what protocols actually build: confidential
+            smart contracts, post-quantum security, zero-knowledge systems, token
+            design, and emerging Layer-1 ecosystems&mdash;testing early networks
+            firsthand and sharing clear, non-promotional observations.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- D. ECOSYSTEM PARTICIPATION -->
+    <!-- 02 / RESEARCH -->
+    <section id="research" class="editorial-section reveal-on-scroll">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">02 &middot; Research</span>
+          <h2>Protocol studies &amp; field notes.</h2>
+        </div>
+
+        <div
+          id="research-filter-bar"
+          class="category-filter-bar"
+          role="group"
+          aria-label="Filter research by category"
+        ></div>
+
+        <div id="research-list" class="clean-list">
+          <article class="research-row">
+            <div>
+              <div class="row-title-line">
+                <h3>Zama</h3>
+                <span class="row-tag">Privacy Technology</span>
+              </div>
+              <p class="row-summary">
+                Exploring how Fully Homomorphic Encryption (FHE) enables confidential smart contracts atop public EVM networks.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <p class="quiet-note">
+          Independent research interests &mdash; not endorsements, partnerships, or financial advice.
+        </p>
+      </div>
+    </section>
+
+    <!-- 03 / ECOSYSTEM -->
     <section id="ecosystem" class="editorial-section reveal-on-scroll">
-      <div class="container section-grid">
-        <div class="section-label"><span>03</span> Ecosystem</div>
-
-        <div>
-          <div class="section-intro-head">
-            <h2>Verified credentials &amp; <em>participation.</em></h2>
-            <p class="section-lead">
-              Verifiable on-chain credentials and hands-on ecosystem exploration.
-            </p>
-          </div>
-
-          <div class="credentials-grid">
-            <article class="credential-card">
-              <div class="credential-head">
-                <h3>Zama OG NFT</h3>
-                <span class="credential-tag">Verified NFT</span>
-              </div>
-              <p class="credential-desc">
-                Earned for original educational content creation and early community
-                participation around Zama&rsquo;s confidential blockchain ecosystem.
-              </p>
-            </article>
-
-            <article class="credential-card">
-              <div class="credential-head">
-                <h3>Kite AI SBT</h3>
-                <span class="credential-tag">Verified SBT</span>
-              </div>
-              <p class="credential-desc">
-                Non-transferable Soulbound Token awarded for consistent public content
-                creation analyzing Kite AI&rsquo;s agentic infrastructure.
-              </p>
-            </article>
-          </div>
-
-          <div class="participation-summary">
-            <div class="participation-item">
-              <h3>Testnet Exploration</h3>
-              <p>Hands-on testing of early public testnets, wallet flows, and protocol tooling.</p>
-            </div>
-            <div class="participation-item">
-              <h3>Community Writing</h3>
-              <p>Publishing independent technical breakdowns and ecosystem explainers.</p>
-            </div>
-            <div class="participation-item">
-              <h3>On-Chain Continuity</h3>
-              <p>Active exploration across EVM and emerging Web3 ecosystems since 2020.</p>
-            </div>
-          </div>
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">03 &middot; Ecosystem</span>
+          <h2>Verified credentials &amp; participation.</h2>
         </div>
+
+        <div class="credentials-grid">
+          <article class="credential-card">
+            <div class="credential-head">
+              <h3>Zama OG NFT</h3>
+              <span class="credential-tag">NFT</span>
+            </div>
+            <p class="credential-desc">
+              Earned for educational content creation and early ecosystem participation around Zama.
+            </p>
+          </article>
+
+          <article class="credential-card">
+            <div class="credential-head">
+              <h3>Kite AI SBT</h3>
+              <span class="credential-tag">SBT</span>
+            </div>
+            <p class="credential-desc">
+              Soulbound token awarded for consistent content creation on Kite AI infrastructure.
+            </p>
+          </article>
+        </div>
+
+        <p class="quiet-note">
+          Active across early public testnets, ecosystem research, and on-chain exploration since 2020.
+        </p>
       </div>
     </section>
 
-    <!-- E. SELECTED WRITING -->
+    <!-- 04 / WRITING -->
     <section id="writing" class="editorial-section reveal-on-scroll">
-      <div class="container section-grid">
-        <div class="section-label"><span>04</span> Writing</div>
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">04 &middot; Writing</span>
+          <h2>Selected writing.</h2>
+        </div>
 
-        <div>
-          <div class="section-intro-head">
-            <h2>Selected threads &amp; <em>dispatches.</em></h2>
-            <p class="section-lead">
-              Analytical commentary and ecosystem breakdowns published on X.
-            </p>
-          </div>
-
-          <div id="writing-list" class="writing-list">
-            <article class="writing-item">
-              <div>
-                <div class="writing-meta"><span>Privacy Technology</span> &middot; <time>2026</time></div>
-                <h3>Programmable Confidentiality (FHE) vs. Legacy Privacy Coins</h3>
-                <p class="writing-desc">Why encrypted state execution on public EVM chains changes the architecture of confidential DeFi.</p>
-              </div>
-            </article>
-          </div>
-
-          <div class="writing-more-row">
-            <a
-              href="https://x.com/rokixzone"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-secondary"
-            >
-              <span>All Posts on @rokixzone</span>
-              <span aria-hidden="true">&#8599;</span>
-            </a>
-          </div>
+        <div id="writing-list" class="clean-list">
+          <a class="writing-row" href="https://x.com/rokixzone" target="_blank" rel="noopener noreferrer">
+            <div>
+              <h3>Programmable Confidentiality (FHE) vs. Legacy Privacy Coins</h3>
+              <span class="writing-cat">Privacy Technology &middot; 2026</span>
+            </div>
+            <span class="writing-arrow" aria-hidden="true">&#8599;</span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- F. CONNECT -->
+    <!-- 05 / CONNECT (Icon-Only Social Links — No Usernames Shown) -->
     <section id="connect" class="editorial-section reveal-on-scroll">
-      <div class="container section-grid">
-        <div class="section-label"><span>05</span> Connect</div>
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">05 &middot; Connect</span>
+          <h2>Connect.</h2>
+        </div>
 
-        <div>
-          <div class="section-intro-head">
-            <h2>Direct <em>channels.</em></h2>
-            <p class="section-lead">
-              Official accounts for research discussions and correspondence.
-            </p>
-          </div>
+        <div class="social-icon-bar">
+          <a
+            href="https://x.com/rokixzone"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-link"
+            aria-label="X"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
 
-          <div id="clipboard-live-status" class="visually-hidden" aria-live="polite"></div>
+          <a
+            href="https://t.me/UrRokiX"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-link"
+            aria-label="Telegram"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
 
-          <div class="connect-list">
-            <a
-              href="https://x.com/rokixzone"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="channel-row"
-            >
-              <div class="channel-left">
-                <span class="channel-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                </span>
-                <div>
-                  <div class="channel-name">X</div>
-                  <div class="channel-handle">@rokixzone</div>
-                </div>
-              </div>
-              <span class="channel-action">Open &#8599;</span>
-            </a>
+          <a
+            href="https://discord.com/users/urroki"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-link"
+            aria-label="Discord"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/>
+            </svg>
+          </a>
 
-            <a
-              href="https://t.me/UrRokiX"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="channel-row"
-            >
-              <div class="channel-left">
-                <span class="channel-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
-                </span>
-                <div>
-                  <div class="channel-name">Telegram</div>
-                  <div class="channel-handle">@UrRokiX</div>
-                </div>
-              </div>
-              <span class="channel-action">Message &#8599;</span>
-            </a>
-
-            <button
-              type="button"
-              id="copy-discord-btn"
-              class="channel-row"
-              data-copy-handle="urroki"
-            >
-              <div class="channel-left">
-                <span class="channel-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>
-                </span>
-                <div>
-                  <div class="channel-name">Discord</div>
-                  <div class="channel-handle">urroki</div>
-                </div>
-              </div>
-              <span class="channel-action">Copy</span>
-            </button>
-
-            <a
-              href="https://github.com/urroki"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="channel-row"
-            >
-              <div class="channel-left">
-                <span class="channel-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-                </span>
-                <div>
-                  <div class="channel-name">GitHub</div>
-                  <div class="channel-handle">urroki</div>
-                </div>
-              </div>
-              <span class="channel-action">Open &#8599;</span>
-            </a>
-          </div>
+          <a
+            href="https://github.com/urroki"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-link"
+            aria-label="GitHub"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+            </svg>
+          </a>
         </div>
       </div>
     </section>
   </main>
 
   <!-- ======================================================================
-       MINIMAL COLOPHON FOOTER
+       FOOTER
        ====================================================================== -->
   <footer class="site-footer">
     <div class="container footer-inner">
@@ -535,7 +424,7 @@
         <span aria-hidden="true">&middot;</span>
         <em>Signal over noise.</em>
       </div>
-      <div>Independent Web3 Research &middot; Not Financial Advice &middot; &copy; 2020&ndash;2026</div>
+      <div>&copy; 2020&ndash;2026 ROKI</div>
     </div>
   </footer>
 
@@ -550,7 +439,7 @@
   >
     <div class="dossier-modal-inner">
       <div class="dossier-modal-header">
-        <span id="dossier-meta" class="dossier-modal-meta">Research Dossier</span>
+        <span id="dossier-meta" class="dossier-modal-meta">Research Notes</span>
         <form method="dialog">
           <button type="submit" class="dossier-close-btn" autofocus>
             Close <span aria-hidden="true">&times;</span>
@@ -559,17 +448,17 @@
       </div>
 
       <div class="dossier-modal-body">
-        <h1 id="dossier-title" class="dossier-modal-title">Research Dossier</h1>
+        <h1 id="dossier-title" class="dossier-modal-title">Research Notes</h1>
         <p id="dossier-thesis" class="dossier-modal-thesis"></p>
 
         <div class="evidence-split">
           <div class="evidence-pane is-verified">
-            <div class="evidence-pane-label">Verified Protocol Facts</div>
+            <div class="evidence-pane-label">Verified Facts</div>
             <ul id="dossier-verified-list" class="evidence-list" role="list"></ul>
           </div>
 
           <div class="evidence-pane is-analysis">
-            <div class="evidence-pane-label">Independent Observations</div>
+            <div class="evidence-pane-label">Personal Analysis</div>
             <ul id="dossier-analysis-list" class="evidence-list" role="list"></ul>
           </div>
         </div>
@@ -582,10 +471,12 @@
           href="https://x.com/rokixzone"
           target="_blank"
           rel="noopener noreferrer"
-          class="btn-minimal"
+          class="social-icon-link"
+          aria-label="X"
         >
-          <span>@rokixzone</span>
-          <span aria-hidden="true">&#8599;</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
         </a>
       </div>
     </div>

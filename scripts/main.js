@@ -16,9 +16,7 @@ function escapeHtml(value) {
 const prefersReducedMotion = () =>
   window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* ==========================================================================
-   1. STICKY HEADER & SCROLL-SPY
-   ========================================================================== */
+/* 1. STICKY HEADER & SCROLL-SPY */
 function initHeaderAndScrollSpy() {
   const header = document.querySelector('.site-header');
   const navLinks = document.querySelectorAll('[data-nav-section]');
@@ -56,9 +54,7 @@ function initHeaderAndScrollSpy() {
   }
 }
 
-/* ==========================================================================
-   2. MOBILE NAVIGATION DRAWER (<dialog>)
-   ========================================================================== */
+/* 2. MOBILE NAVIGATION DRAWER */
 function initMobileDrawer() {
   const drawer = document.getElementById('nav-drawer');
   const openBtn = document.getElementById('drawer-open');
@@ -182,39 +178,24 @@ function initMobileDrawer() {
   });
 }
 
-/* ==========================================================================
-   3. MINIMAL RESEARCH ARCHIVE + INTERACTIVE DOSSIER DIALOG
-   ========================================================================== */
+/* 3. COMPACT RESEARCH ARCHIVE + DOSSIER MODAL */
 function renderResearchRow(entry) {
   return `
     <article class="research-row">
       <div>
-        <div class="research-meta">
-          <span class="research-primary-cat">${escapeHtml(entry.primaryCategory)}</span>
-          <span aria-hidden="true">&middot;</span>
-          <time>${escapeHtml(entry.date)}</time>
+        <div class="row-title-line">
+          <h3>${escapeHtml(entry.project)}</h3>
+          <span class="row-tag">${escapeHtml(entry.primaryCategory)}</span>
         </div>
-        <h3>${escapeHtml(entry.project)}</h3>
-        <p class="research-summary">${escapeHtml(entry.summary)}</p>
-        <div class="research-distinction">
-          <div class="distinction-line">
-            <span class="badge-verified">Verified</span>
-            <span>${escapeHtml(entry.verifiedBrief)}</span>
-          </div>
-          <div class="distinction-line">
-            <span class="badge-analysis">Analysis</span>
-            <span>${escapeHtml(entry.analysisBrief)}</span>
-          </div>
-        </div>
+        <p class="row-summary">${escapeHtml(entry.summary)}</p>
       </div>
-
-      <div class="research-actions">
+      <div>
         <button
           type="button"
-          class="btn-minimal"
+          class="btn-text-action"
           data-open-dossier="${escapeHtml(entry.id)}"
         >
-          <span>Dossier</span>
+          <span>Notes</span>
           <span class="visually-hidden">: ${escapeHtml(entry.project)}</span>
           <span aria-hidden="true">&rarr;</span>
         </button>
@@ -281,15 +262,9 @@ function initResearchArchive() {
       );
       if (!entry) return;
 
-      if (modalMeta) {
-        modalMeta.textContent = `${entry.primaryCategory} · ${entry.date}`;
-      }
-      if (modalTitle) {
-        modalTitle.textContent = entry.project;
-      }
-      if (modalThesis) {
-        modalThesis.textContent = entry.thesis;
-      }
+      if (modalMeta) modalMeta.textContent = `${entry.primaryCategory} · ${entry.date}`;
+      if (modalTitle) modalTitle.textContent = entry.project;
+      if (modalThesis) modalThesis.textContent = entry.thesis;
       if (modalVerified) {
         modalVerified.innerHTML = entry.verifiedFacts
           .map((item) => `<li>${escapeHtml(item)}</li>`)
@@ -300,9 +275,7 @@ function initResearchArchive() {
           .map((item) => `<li>${escapeHtml(item)}</li>`)
           .join('');
       }
-      if (modalXLink) {
-        modalXLink.href = entry.xLink;
-      }
+      if (modalXLink) modalXLink.href = entry.xLink;
 
       dossierDialog.showModal();
     });
@@ -316,9 +289,7 @@ function initResearchArchive() {
           event.clientY <= rect.top + rect.height &&
           rect.left <= event.clientX &&
           event.clientX <= rect.left + rect.width;
-        if (!inside) {
-          dossierDialog.close();
-        }
+        if (!inside) dossierDialog.close();
       });
     }
   }
@@ -326,88 +297,30 @@ function initResearchArchive() {
   renderList();
 }
 
-/* ==========================================================================
-   4. SELECTED WRITING
-   ========================================================================== */
+/* 4. COMPACT SELECTED WRITING */
 function initSelectedWriting() {
   const listEl = document.getElementById('writing-list');
   if (!listEl || !SELECTED_WRITING.length) return;
 
   listEl.innerHTML = SELECTED_WRITING.map(
     (post) => `
-      <article class="writing-item">
+      <a
+        class="writing-row"
+        href="${escapeHtml(post.url)}"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         <div>
-          <div class="writing-meta">
-            <span>${escapeHtml(post.category)}</span> &middot; <time>${escapeHtml(post.date)}</time>
-          </div>
           <h3>${escapeHtml(post.title)}</h3>
-          <p class="writing-desc">${escapeHtml(post.description)}</p>
+          <span class="writing-cat">${escapeHtml(post.category)} &middot; ${escapeHtml(post.date)}</span>
         </div>
-        <div>
-          <a
-            class="btn-minimal"
-            href="${escapeHtml(post.url)}"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span>Read</span>
-            <span class="visually-hidden">: ${escapeHtml(post.title)}</span>
-            <span aria-hidden="true">&#8599;</span>
-          </a>
-        </div>
-      </article>
+        <span class="writing-arrow" aria-hidden="true">&#8599;</span>
+      </a>
     `
   ).join('');
 }
 
-/* ==========================================================================
-   5. DISCORD HANDLE COPY
-   ========================================================================== */
-function initDiscordCopy() {
-  const copyBtn = document.getElementById('copy-discord-btn');
-  const liveStatus = document.getElementById('clipboard-live-status');
-  if (!copyBtn) return;
-
-  const actionEl = copyBtn.querySelector('.channel-action');
-  let timer = null;
-
-  copyBtn.addEventListener('click', async () => {
-    const handle = copyBtn.dataset.copyHandle || 'urroki';
-    let copied = false;
-
-    try {
-      await navigator.clipboard.writeText(handle);
-      copied = true;
-    } catch {
-      const input = document.createElement('input');
-      input.value = handle;
-      input.setAttribute('readonly', '');
-      input.style.position = 'fixed';
-      input.style.opacity = '0';
-      document.body.appendChild(input);
-      input.select();
-      copied = document.execCommand('copy');
-      input.remove();
-    }
-
-    if (copied) {
-      copyBtn.classList.add('is-copied');
-      if (actionEl) actionEl.textContent = 'Copied';
-      if (liveStatus) {
-        liveStatus.textContent = 'Copied Discord username urroki to clipboard.';
-      }
-      if (timer) clearTimeout(timer);
-      timer = setTimeout(() => {
-        copyBtn.classList.remove('is-copied');
-        if (actionEl) actionEl.textContent = 'Copy';
-      }, 2200);
-    }
-  });
-}
-
-/* ==========================================================================
-   6. SUBTLE SCROLL REVEAL (Deferred via rAF to avoid Forced Reflow)
-   ========================================================================== */
+/* 5. SUBTLE SCROLL REVEAL */
 function initScrollReveals() {
   if (prefersReducedMotion()) return;
 
@@ -444,5 +357,4 @@ initHeaderAndScrollSpy();
 initMobileDrawer();
 initResearchArchive();
 initSelectedWriting();
-initDiscordCopy();
 initScrollReveals();

@@ -1,20 +1,21 @@
 /* ==========================================================================
-   ROKI — MINIMAL EDITORIAL COMPONENTS (RESEARCH, MODAL, ECOSYSTEM, WRITING)
+   ROKI — ULTRA-MINIMAL COMPONENTS & ICON-ONLY SOCIAL BAR
    ========================================================================== */
 
 /* Category Filter Strip */
 .category-filter-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-bottom: 1.75rem;
+  gap: 0.35rem;
+  margin-bottom: 1.5rem;
+  min-width: 0;
 }
 
-@media (max-width: 680px) {
+@media (max-width: 640px) {
   .category-filter-bar {
     flex-wrap: nowrap;
     overflow-x: auto;
-    padding-bottom: 0.35rem;
+    padding-bottom: 0.3rem;
     scrollbar-width: none;
   }
 
@@ -27,8 +28,8 @@
   flex-shrink: 0;
   display: inline-flex;
   align-items: center;
-  min-block-size: 2.2rem;
-  padding: 0.3rem 0.7rem;
+  min-block-size: 2.1rem;
+  padding: 0.25rem 0.65rem;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-xs);
   font-family: var(--font-mono);
@@ -51,133 +52,92 @@
   color: var(--accent-signal);
 }
 
-/* Minimal Hairline Research Index */
-.research-list {
-  border-top: 1px solid var(--border-medium);
+/* Compact Research List */
+.clean-list {
+  border-top: 1px solid var(--border-subtle);
 }
 
 .research-row {
-  padding-block: 1.65rem;
-  border-bottom: 1px solid var(--border-subtle);
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  gap: 1.25rem 2rem;
-  align-items: start;
+  gap: 0.75rem 1.5rem;
+  align-items: center;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--border-subtle);
 }
 
-@media (max-width: 680px) {
+@media (max-width: 560px) {
   .research-row {
     grid-template-columns: minmax(0, 1fr);
-    gap: 1rem;
+    align-items: start;
   }
 }
 
-.research-meta {
+.row-title-line {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.85rem;
-  margin-bottom: 0.45rem;
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  color: var(--ink-muted);
-}
-
-.research-primary-cat {
-  color: var(--accent-signal);
-}
-
-.research-row h3 {
-  font-size: 1.25rem;
-  margin-bottom: 0.45rem;
-}
-
-.research-summary {
-  max-width: 62ch;
-  font-size: 0.9375rem;
-  color: var(--ink-secondary);
-  line-height: 1.65;
-  margin-bottom: 0.9rem;
-}
-
-.research-distinction {
-  display: flex;
-  flex-direction: column;
-  gap: 0.38rem;
-  max-width: 62ch;
-  font-size: 0.84375rem;
-  color: var(--ink-secondary);
-}
-
-.distinction-line {
-  display: flex;
   align-items: baseline;
-  gap: 0.6rem;
+  gap: 0.45rem 0.75rem;
+  margin-bottom: 0.28rem;
 }
 
-.badge-verified,
-.badge-analysis {
-  flex-shrink: 0;
+.row-title-line h3 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+.row-tag {
   font-family: var(--font-mono);
   font-size: 0.6875rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.badge-verified {
-  color: var(--accent-verified);
-}
-
-.badge-analysis {
   color: var(--accent-signal);
 }
 
-.research-actions {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding-top: 0.2rem;
+.row-summary {
+  max-width: 54ch;
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+  line-height: 1.6;
 }
 
-.btn-minimal {
+.btn-text-action {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
-  min-block-size: 2.35rem;
-  padding: 0.35rem 0.75rem;
-  border: 1px solid var(--border-medium);
+  gap: 0.35rem;
+  min-block-size: 2.25rem;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--border-subtle);
   border-radius: var(--radius-xs);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  color: var(--ink-primary);
+  color: var(--ink-secondary);
   white-space: nowrap;
-  transition: border-color var(--duration-fast) ease, color var(--duration-fast) ease;
+  transition: color var(--duration-fast) ease, border-color var(--duration-fast) ease;
 }
 
-.btn-minimal:hover {
+.btn-text-action:hover {
+  color: var(--ink-primary);
   border-color: var(--accent-signal);
-  color: var(--accent-signal);
 }
 
-.section-footnote {
-  margin-top: 1.35rem;
+.quiet-note {
+  margin-top: 1.15rem;
   font-size: var(--text-xs);
   color: var(--ink-muted);
 }
 
 /* ==========================================================================
-   INTERACTIVE RESEARCH DOSSIER MODAL (<dialog closedby="any">)
+   RESEARCH DOSSIER MODAL (<dialog closedby="any">)
    ========================================================================== */
 .dossier-dialog {
   margin: auto;
-  width: min(44rem, calc(100dvw - 1.75rem));
-  max-height: min(85svh, 48rem);
+  width: min(40rem, calc(100dvw - 1.75rem));
+  max-height: min(85svh, 44rem);
   padding: 0;
   background: var(--bg-surface);
   color: var(--ink-primary);
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--border-medium);
   border-radius: var(--radius-sm);
-  box-shadow: 0 24px 72px rgba(0, 0, 0, 0.75);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.72);
 }
 
 .dossier-dialog::backdrop {
@@ -188,7 +148,7 @@
 .dossier-modal-inner {
   display: flex;
   flex-direction: column;
-  max-height: min(85svh, 48rem);
+  max-height: min(85svh, 44rem);
 }
 
 .dossier-modal-header {
@@ -196,64 +156,59 @@
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 1rem 1.4rem;
+  padding: 0.95rem 1.35rem;
   border-bottom: 1px solid var(--border-subtle);
 }
 
 .dossier-modal-meta {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--accent-signal);
 }
 
 .dossier-close-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
-  min-block-size: 2.35rem;
-  padding: 0.3rem 0.75rem;
-  border: 1px solid var(--border-medium);
+  gap: 0.35rem;
+  min-block-size: 2.25rem;
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--border-subtle);
   border-radius: var(--radius-xs);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  text-transform: uppercase;
 }
 
 .dossier-close-btn:hover {
   border-color: var(--accent-signal);
-  color: var(--accent-signal);
 }
 
 .dossier-modal-body {
-  padding: 1.5rem 1.4rem;
+  padding: 1.4rem 1.35rem;
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  gap: 1.35rem;
+  gap: 1.25rem;
 }
 
 .dossier-modal-title {
-  font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem);
+  font-size: 1.45rem;
 }
 
 .dossier-modal-thesis {
-  padding-left: 1rem;
+  padding-left: 0.9rem;
   border-left: 2px solid var(--accent-signal);
-  font-size: 0.96875rem;
+  font-size: 0.9375rem;
   color: var(--ink-primary);
-  line-height: 1.65;
+  line-height: 1.62;
 }
 
 .evidence-split {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.25rem;
-  padding-top: 0.5rem;
 }
 
-@media (max-width: 680px) {
+@media (max-width: 640px) {
   .evidence-split {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -262,10 +217,9 @@
 .evidence-pane-label {
   font-family: var(--font-mono);
   font-size: 0.6875rem;
-  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.5rem;
 }
 
 .evidence-pane.is-verified .evidence-pane-label {
@@ -280,15 +234,15 @@
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 0.45rem;
   font-size: var(--text-sm);
   color: var(--ink-secondary);
-  line-height: 1.58;
+  line-height: 1.56;
 }
 
 .evidence-list li {
   position: relative;
-  padding-left: 0.9rem;
+  padding-left: 0.85rem;
 }
 
 .evidence-list li::before {
@@ -300,11 +254,10 @@
 
 .dossier-modal-footer {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  padding: 0.95rem 1.4rem;
+  padding: 0.85rem 1.35rem;
   border-top: 1px solid var(--border-subtle);
 }
 
@@ -314,23 +267,22 @@
 }
 
 /* ==========================================================================
-   03 / ECOSYSTEM PARTICIPATION & CREDENTIALS
+   ECOSYSTEM CREDENTIALS
    ========================================================================== */
 .credentials-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
-  margin-bottom: 2rem;
 }
 
-@media (max-width: 680px) {
+@media (max-width: 600px) {
   .credentials-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }
 
 .credential-card {
-  padding: 1.35rem;
+  padding: 1.25rem;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
@@ -341,17 +293,17 @@
   align-items: baseline;
   justify-content: space-between;
   gap: 0.75rem;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.4rem;
 }
 
 .credential-head h3 {
-  font-size: 1.125rem;
+  font-size: 1.05rem;
 }
 
 .credential-tag {
   font-family: var(--font-mono);
   font-size: 0.6875rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--accent-verified);
 }
@@ -359,175 +311,100 @@
 .credential-desc {
   font-size: var(--text-sm);
   color: var(--ink-secondary);
-  line-height: 1.62;
-}
-
-.participation-summary {
-  padding-top: 1.65rem;
-  border-top: 1px solid var(--border-subtle);
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem;
-}
-
-@media (max-width: 680px) {
-  .participation-summary {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.15rem;
-  }
-}
-
-.participation-item h3 {
-  font-size: 0.95rem;
-  margin-bottom: 0.3rem;
-}
-
-.participation-item p {
-  font-size: var(--text-sm);
-  color: var(--ink-secondary);
   line-height: 1.6;
 }
 
 /* ==========================================================================
-   04 / SELECTED WRITING
+   SELECTED WRITING (Compact Single-Row Editorial Index)
    ========================================================================== */
-.writing-list {
-  border-top: 1px solid var(--border-medium);
-}
-
-.writing-item {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 0.75rem 2rem;
-  align-items: center;
-  padding-block: 1.35rem;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-@media (max-width: 640px) {
-  .writing-item {
-    grid-template-columns: minmax(0, 1fr);
-    align-items: start;
-  }
-}
-
-.writing-meta {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  color: var(--ink-muted);
-  margin-bottom: 0.3rem;
-}
-
-.writing-meta span {
-  color: var(--accent-signal);
-}
-
-.writing-item h3 {
-  font-size: 1.08rem;
-  margin-bottom: 0.3rem;
-  transition: color var(--duration-fast) ease;
-}
-
-.writing-item:hover h3 {
-  color: var(--accent-signal);
-}
-
-.writing-desc {
-  max-width: 58ch;
-  font-size: var(--text-sm);
-  color: var(--ink-secondary);
-}
-
-.writing-more-row {
-  margin-top: 1.5rem;
-}
-
-/* ==========================================================================
-   05 / CONNECT CHANNELS
-   ========================================================================== */
-.connect-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.85rem;
-}
-
-@media (max-width: 560px) {
-  .connect-list {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-.channel-row {
+.writing-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  min-block-size: 4.5rem;
-  padding: 1rem 1.2rem;
+  padding-block: 1.1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  transition: color var(--duration-fast) ease;
+}
+
+.writing-row:hover h3 {
+  color: var(--accent-signal);
+}
+
+.writing-row h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 0.2rem;
+  transition: color var(--duration-fast) ease;
+}
+
+.writing-cat {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--ink-muted);
+}
+
+.writing-arrow {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  transition: color var(--duration-fast) ease, transform var(--duration-fast) ease;
+}
+
+.writing-row:hover .writing-arrow {
+  color: var(--accent-signal);
+  transform: translate(2px, -2px);
+}
+
+/* ==========================================================================
+   ICON-ONLY SOCIAL LINKS (No Usernames Shown)
+   ========================================================================== */
+.social-icon-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.social-icon-link {
+  width: 3rem;
+  height: 3rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
-  text-align: left;
+  color: var(--ink-secondary);
   transition:
+    color var(--duration-fast) ease,
     border-color var(--duration-fast) ease,
-    background-color var(--duration-fast) ease;
+    transform var(--duration-fast) var(--ease-editorial);
 }
 
-.channel-row:hover {
-  border-color: var(--accent-signal-border);
-  background: var(--bg-surface-hover);
+.social-icon-link:hover {
+  color: var(--ink-primary);
+  border-color: var(--accent-signal);
+  transform: translateY(-2px);
 }
 
-.channel-left {
-  display: flex;
-  align-items: center;
-  gap: 0.9rem;
-}
-
-.channel-icon {
+.social-icon-link svg {
   width: 1.15rem;
   height: 1.15rem;
-  color: var(--ink-primary);
-  flex-shrink: 0;
-}
-
-.channel-icon svg {
-  width: 100%;
-  height: 100%;
   fill: currentColor;
 }
 
-.channel-name {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink-muted);
-}
-
-.channel-handle {
-  font-size: 1rem;
-  font-weight: 600;
-  color: var(--ink-primary);
-}
-
-.channel-action {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  color: var(--ink-muted);
-  white-space: nowrap;
-}
-
-.channel-row:hover .channel-action,
-.channel-row.is-copied .channel-action {
-  color: var(--accent-signal);
+.social-icon-bar.is-compact .social-icon-link {
+  width: 2.65rem;
+  height: 2.65rem;
+  background: transparent;
 }
 
 /* ==========================================================================
    MINIMAL FOOTER
    ========================================================================== */
 .site-footer {
-  padding-block: 2.5rem 3rem;
+  padding-block: 2.25rem 2.75rem;
 }
 
 .footer-inner {
@@ -543,30 +420,30 @@
 .footer-brand-line {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.5rem;
   color: var(--ink-secondary);
 }
 
 .footer-brand-line em {
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: 1rem;
+  font-size: 0.98rem;
   color: var(--accent-signal);
 }
 
 /* ==========================================================================
-   PROGRESSIVE REDUCED-MOTION-SAFE REVEAL
+   SUBTLE REVEAL
    ========================================================================== */
 @media (prefers-reduced-motion: no-preference) {
   .reveal-on-scroll {
     transition:
-      opacity 460ms var(--ease-editorial),
-      transform 460ms var(--ease-editorial);
+      opacity 440ms var(--ease-editorial),
+      transform 440ms var(--ease-editorial);
   }
 
   .reveal-on-scroll.reveal-pending {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(8px);
   }
 
   .reveal-on-scroll.is-visible {
